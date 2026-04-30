@@ -1,0 +1,136 @@
+@import url('https://fonts.googleapis.com/css2?family=Lexend:wght@400;700;800;900&family=Space+Grotesk:wght@400;500;700&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Space Grotesk", ui-sans-serif, system-ui, sans-serif;
+  --font-lexend: "Lexend", sans-serif;
+}
+
+@layer base {
+  body {
+    @apply overflow-x-hidden bg-[#131313] font-sans text-[#e5e2e1];
+    background-image: radial-gradient(#2a2a2a 1px, transparent 1px);
+    background-size: 20px 20px;
+  }
+
+  button {
+    @apply select-none;
+  }
+}
+
+@layer components {
+  .neo-border {
+    @apply border-4 border-zinc-900;
+  }
+
+  .neo-shadow-orange {
+    @apply shadow-[4px_4px_0px_0px_#FF8C00];
+  }
+
+  .neo-shadow-red {
+    @apply shadow-[8px_8px_0_0_#e60000];
+  }
+
+  .stamp-effect {
+    @apply -rotate-12 border-4 border-double border-[#e60000] px-3 py-1 font-black uppercase text-[#e60000] opacity-80;
+  }
+}
+
+@keyframes shake {
+  0%, 100% { transform: translate(0, 0) rotate(0); }
+  15% { transform: translate(-8px, 4px) rotate(-1deg); }
+  30% { transform: translate(8px, -4px) rotate(1deg); }
+  45% { transform: translate(-6px, -3px) rotate(0.6deg); }
+  60% { transform: translate(6px, 3px) rotate(-0.6deg); }
+  75% { transform: translate(-3px, 2px) rotate(0.4deg); }
+}
+
+@keyframes flash {
+  0% { opacity: 0; }
+  8% { opacity: 1; }
+  16% { opacity: 0; }
+  26% { opacity: 0.8; }
+  100% { opacity: 0; }
+}
+
+@keyframes shatter {
+  0% { opacity: 0; filter: blur(0); transform: scale(1); }
+  18% { opacity: 1; filter: blur(1px); transform: scale(1.02); }
+  100% { opacity: 0; filter: blur(8px); transform: scale(1.08) rotate(1deg); }
+}
+
+@keyframes judgement {
+  0%, 100% { filter: brightness(1); }
+  40% { filter: brightness(0.42) contrast(1.25); }
+}
+
+@keyframes answer-tension-soft {
+  0%, 100% { transform: translate3d(0, 0, 0) rotate(0deg); }
+  25% { transform: translate3d(-1px, 1px, 0) rotate(-0.15deg); }
+  50% { transform: translate3d(1px, -1px, 0) rotate(0.15deg); }
+  75% { transform: translate3d(-1px, 0, 0) rotate(-0.1deg); }
+}
+
+@keyframes answer-tension-medium {
+  0%, 100% { transform: translate3d(0, 0, 0) rotate(0deg); }
+  20% { transform: translate3d(-3px, 2px, 0) rotate(-0.35deg); }
+  40% { transform: translate3d(3px, -2px, 0) rotate(0.35deg); }
+  60% { transform: translate3d(-2px, -1px, 0) rotate(-0.25deg); }
+  80% { transform: translate3d(2px, 1px, 0) rotate(0.25deg); }
+}
+
+@keyframes answer-tension-hard {
+  0%, 100% { transform: translate3d(0, 0, 0) rotate(0deg); }
+  16% { transform: translate3d(-6px, 3px, 0) rotate(-0.7deg); }
+  32% { transform: translate3d(6px, -3px, 0) rotate(0.7deg); }
+  48% { transform: translate3d(-5px, -2px, 0) rotate(-0.55deg); }
+  64% { transform: translate3d(5px, 2px, 0) rotate(0.55deg); }
+  80% { transform: translate3d(-3px, 1px, 0) rotate(-0.35deg); }
+}
+
+@keyframes answer-tension-flatline {
+  0%, 100% { transform: translate3d(-5px, 0, 0) rotate(-0.45deg); }
+  50% { transform: translate3d(5px, 0, 0) rotate(0.45deg); }
+}
+
+.animate-shake {
+  animation: shake 0.55s both;
+}
+
+.animate-flash {
+  animation: flash 0.8s both;
+}
+
+.animate-shatter {
+  animation: shatter 0.85s both;
+}
+
+.animate-judgement {
+  animation: judgement 0.8s both;
+}
+
+.answer-shake-soft {
+  animation: answer-tension-soft 0.42s linear infinite;
+}
+
+.answer-shake-medium {
+  animation: answer-tension-medium 0.26s linear infinite;
+}
+
+.answer-shake-hard {
+  animation: answer-tension-hard 0.16s linear infinite;
+}
+
+.answer-shake-flatline {
+  animation: answer-tension-flatline 0.18s linear infinite;
+}
+
+.custom-scrollbar::-webkit-scrollbar {
+  width: 4px;
+}
+.custom-scrollbar::-webkit-scrollbar-track {
+  background: transparent;
+}
+.custom-scrollbar::-webkit-scrollbar-thumb {
+  background: #2a2a2a;
+}

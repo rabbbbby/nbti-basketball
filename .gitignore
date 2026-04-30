@@ -1,0 +1,73 @@
+node_modules/
+build/
+dist/
+coverage/
+.DS_Store
+*.log
+.env*
+!.env.example
+*.zip
+
+# local agent / platform state
+.codebuddy/
+.workbuddy/
+_ops/
+
+# wrangler files
+.wrangler
+.dev.vars*
+!.dev.vars.example
+
+.vercel
+
+# auth/session cookies - never commit
+twitter-cookies.json
+xhs-cookies.json
+*cookies*.json
+failure-count.txt
+
+# generated/debug screenshots and local logs
+logs/
+screenshots/
+xhs-*.png
+pw-*.png
+test-log.txt
+post-log.*
+
+# local publishing/runtime artifacts
+posted-games.json
+post-log.json
+
+# ops automation files (local only, not needed for web deploy)
+*-cookies.json
+xhs-queue.json
+tweet-queue.json
+posted-games.json
+target-accounts.csv
+WORKBUDDY_TASKS.md
+OPERATIONS_MANUAL.md
+OPERATION_BRIEF_XCOM.md
+MEME_PROMPTS_NEEDED.md
+ART_PROMPTS_NBTI.md
+analytics-report.cjs
+auto-login.cjs
+cf-analytics.cjs
+cf-debug.cjs
+cf-deeper.cjs
+extract-*.cjs
+force-post.cjs
+get-twitter-stats.cjs
+login-and-save-cookies.cjs
+nba-auto-ops.cjs
+playwright-poster.cjs
+tweet-poster.cjs
+twitter-bot.js
+xhs-*.cjs
+traffic-monitor.js
+test-browser.cjs
+setup-scheduler.bat
+run-login.bat
+share-card-design.html
+vite.vercel.config.ts
+vercel.json
+wrangler.jsonc

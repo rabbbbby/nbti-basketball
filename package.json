@@ -1,0 +1,43 @@
+{
+  "name": "nbti-nba-basketball-type-indicator",
+  "private": true,
+  "version": "2.0.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite --port=3000 --host=0.0.0.0",
+    "build": "vite build",
+    "preview": "npm run build && wrangler dev",
+    "clean": "node -e \"require('fs').rmSync('dist',{recursive:true,force:true})\"",
+    "lint": "tsc --noEmit",
+    "twitter:login": "node twitter-bot.js --login",
+    "twitter:post": "node twitter-bot.js --post-all",
+    "twitter:schedule": "node twitter-bot.js --schedule",
+    "twitter:status": "node twitter-bot.js --status",
+    "monitor:check": "node traffic-monitor.js --check",
+    "monitor:watch": "node traffic-monitor.js --watch",
+    "monitor:report": "node traffic-monitor.js --report",
+    "deploy": "npm run build && wrangler deploy"
+  },
+  "dependencies": {
+    "@tailwindcss/vite": "^4.1.14",
+    "@vitejs/plugin-react": "^5.0.4",
+    "lucide-react": "^0.546.0",
+    "motion": "^12.23.24",
+    "playwright": "^1.59.1",
+    "react": "^19.0.0",
+    "react-dom": "^19.0.0",
+    "sql.js": "^1.14.1",
+    "vite": "^6.2.0"
+  },
+  "devDependencies": {
+    "@cloudflare/vite-plugin": "^1.33.2",
+    "@types/node": "^22.14.0",
+    "@types/react": "^19.0.0",
+    "@types/react-dom": "^19.0.0",
+    "autoprefixer": "^10.4.21",
+    "puppeteer": "^24.42.0",
+    "tailwindcss": "^4.1.14",
+    "typescript": "~5.8.2",
+    "wrangler": "^4.85.0"
+  }
+}
