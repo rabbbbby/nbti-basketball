@@ -16,7 +16,8 @@
     "monitor:check": "node traffic-monitor.js --check",
     "monitor:watch": "node traffic-monitor.js --watch",
     "monitor:report": "node traffic-monitor.js --report",
-    "deploy": "npm run build && wrangler deploy"
+    "deploy": "npm run build && wrangler deploy",
+    "cloudbase": "rm -rf node_modules package-lock.json && npm install --ignore-scripts && npm rebuild sql.js && npm run build"
   },
   "dependencies": {
     "@tailwindcss/vite": "^4.1.14",
